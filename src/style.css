@@ -1,0 +1,196 @@
+
+@import "../src/fonts/font.css";
+
+
+:root {
+    --qara: #212529;
+    --boz: #696969;
+}
+
+.color-qara {
+    color: var(--qara);
+}
+.color-boz {
+    color: var(--boz);
+}
+.color-aciq-boz {
+    color: #aeaeae;
+}
+.text-muted{
+    color: #696969;
+    font-weight: semibold;
+}
+
+.btn-black {
+        background: #000000;
+    color: white;
+    border-radius: 12px;
+    padding: 16px 51px;
+    transition: 0.5s;
+    font-weight: 500;
+}
+.btn-black:hover{
+        background: #2d2d2d;
+}
+.container{
+    margin: auto
+}
+*, body, html {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.averta {
+    font-family: "Averta", sans-serif!important;
+
+}
+.menu li, .menu li a {
+    font-size: 15px;
+    font-family: "Averta";
+    font-weight: 500;
+    color: #212529;
+}
+
+.down-arrow {
+    margin-left: 5px;
+    margin-top: 5px;
+    font-weight: 600;
+    width: 14px;
+    transition: all 0.2s ease-in;
+}
+
+.dropdown:hover .down-arrow {
+    transform: rotate(180deg);
+}
+
+.social-medias i {
+    width: 34px;
+    height: 34px;
+    background-color: #696969;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    transition: all 0.3s ease-in-out;
+}
+.social-medias i:hover {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #fff;
+}
+.start-now {
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 8px;
+    background: #d1f246;
+    padding: 10px 50px;
+    color: #212529;
+    font-family: "Averta", sans-serif;
+}
+.start-now:hover {
+    background: #C4E545;
+}
+.dropdown-content {
+    border-radius: 1em;
+}
+.dropdown-content li a {
+    font-weight: 400;
+    font-size: 1rem;
+
+}
+
+#otaqlar .swiper-slide {
+    width: auto!important ;
+}
+.swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-right: 10px!important ;
+      width: 300px!important ;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+#isdiyenler {
+    padding-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 95%;
+    }
+   
+   
+    .social-medias {
+        display: none;
+    }
+    .language {
+        display: none;
+    }
+    .start-now {
+        padding: 10x 30px;
+        font-size: 12px;
+    }
+    #arzular {
+        display: initial;
+    }
+    #arzular div {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        margin-bottom: 10px;
+        width: 100%;
+    }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        max-width: 700px;
+    }
+
+    .social-medias {
+        display: flex;
+    }
+    .language {
+        display: none;
+    }
+    .start-now {
+        padding: 10px 30px
+    }
+    #arzular {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+    }
+    
+}
+@media (min-width: 1025px) and (max-width: 1280px) {
+    .container {
+        max-width: 1000px;
+    }
+    #arzular {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 1281px) and (max-width: 1536px) {
+    .social-medias {
+        display: flex;
+    }
+    .container {
+        max-width: 1260px;
+    }
+}

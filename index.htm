@@ -1,0 +1,673 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+ 
+  <link href="src/output.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="src/style.css" />
+
+
+  
+</head>
+<body>
+  <header>
+    <div class="max-w-332 container mx-auto">
+        <div class="navbar flex justify-between bg-base-100 shadow-none">
+  <div class="navbar-start w-38">
+    <!-- mobile -->
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-100vw p-2">
+        <li tabindex="0" role="button" class="averta flex justify-between">Akademiya <img src="src/img/arrow.svg" class="down-arrow" alt=""></li>
+        <li tabindex="0" role="button" class="averta flex justify-between">Tədris <img src="src/img/arrow.svg" class="down-arrow" alt=""></li>
+        <li tabindex="0" role="button" class="averta flex justify-between">Karyera mərkəzi <img src="src/img/arrow.svg" class="down-arrow" alt=""></li>
+        <li tabindex="0" role="button" class="averta flex justify-between">Korporativ <img src="src/img/arrow.svg" class="down-arrow" alt=""></li>
+        <li tabindex="0" role="button" class="averta flex justify-between">Əlaqə <img src="src/img/arrow.svg" class="down-arrow" alt=""></li>
+        <li class="flex justify-between">
+          <span><img src="src/img/imgi_4_az.png" alt=""> Azərbaycan </span>
+          <span><img src="src/img/imgi_5_gb.png" alt=""> English </span>
+        </li> 
+      </ul>
+    </div>
+    <img class="w-17.5" src="src/img/imgi_1_div.png" alt="div logo" >
+  </div>
+
+  <!-- desktop -->
+  <div class="navbar-center shadow-none box-0 hidden lg:flex">
+    <ul class="menu shadow-none menu-horizontal px-1 py-2.5">
+      <li class="px-2.5">
+        <div class="dropdown dropdown-hover">
+        <div tabindex="0" role="button" class="averta flex justify-between">Akademiya <img src="src/img/arrow.svg" class="down-arrow" alt=""></div>
+        <ul tabindex="-1" class="dropdown-content menu bg-white z-1 w-70 p-2 shadow-sm">
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Akademiya Haqqında</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Finland təhsil metodu</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Missiya və vizyon</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Vakansiyalar</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Blog</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Sosial Məsuliyyət</a></li>
+        </ul>
+      </div>
+      </li>
+      <li class="px-2.5">
+        <div class="dropdown dropdown-hover">
+        <div tabindex="0" role="button" class="averta flex justify-between">Tədris <img src="src/img/arrow.svg" class="down-arrow" alt=""></div>
+        <ul tabindex="-1" class="dropdown-content menu bg-white z-1 w-70 p-2 shadow-sm">
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Fullstack Proqramlaşdırma</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Digital Marketing</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Data Science</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">IT Project Managment</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">IT Biznes Analitika</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">AI Engineering</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Kibertəhlükəsizlik</a></li>
+        </ul>
+      </div>
+      </li>
+      <li class="px-2.5">
+       <div class="dropdown dropdown-hover">
+        <div tabindex="0" role="button" class="averta flex justify-between">Karyera mərkəzi <img src="src/img/arrow.svg" class="down-arrow" alt=""></div>
+        <ul tabindex="-1" class="dropdown-content menu bg-white z-1 w-70 p-2 shadow-sm">
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Mərkəz haqda</a></li>
+          <li><a><img src="src/img/imgi_2_menu-icon.svg" class="menu-icon" alt="">Gələcək maaşını hesabla</a></li>
+        </ul>
+      </div>
+      </li>
+      <li class="px-2.5"><a>Korporativ</a></li>
+      <li class="px-2.5"><a>Əlaqə</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+    <div class="social-medias hidden gap-2 justify-between mr-10">
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-tiktok"></i>
+      <i class="fa-brands fa-linkedin-in"></i>
+      <i class="fa-brands fa-facebook-f"></i>
+    </div>
+    <div class="language mr-10 mt-2">
+      <div>
+        <div class="dropdown dropdown-hover">
+        <div tabindex="0" role="button" class="averta flex justify-between"><img src="src/img/imgi_4_az.png" width="26px" alt=""> <img src="src/img/arrow.svg" class="down-arrow" alt=""></div>
+        <ul tabindex="-1" class="dropdown-content menu rounded-box z-1 w-52 bg-white p-2 shadow-sm">
+          <li><a>Azərbaycan</a></li>
+          <li><a>English</a></li>
+        </ul>
+      </div>
+      </div>
+    </div>
+    <a class="start-now">Müraciət et</a>
+  </div>
+</div>
+    </div>
+  </header>
+  <main>
+    <section id="tanitim">
+      <div class="container mt-10 flex flex-col justify-items-center justify-center text-center items-center mx-auto">
+        <span class="lg:text-[100px] lg:leading-30 md:text-5xl sm:text-3xl text-xl color-qara  averta font-bold">Beynəlxalq sertifikat əlçatmaz ola bilməz.</span>
+          <span class="text-muted lg:text-[32px] md:text-3xl sm:text-md text-md averta">Pulsuz demo dərs ilə sına</span>
+          <button class="btn-black mt-4">Sınaq dərsinə yazıl</button>
+      </div>
+    </section>
+      <img src="src/img/imgi_6_banner.png" class="w-screen object-cover" alt="">
+      <section class="saheler">
+        <div class="container">
+          <h1 class="font-title text-2xl md:text-3xl lg:text-[70px] color-qara averta font-bold">Hansı sahəni öyrənmək <br/> <span class="color-aciq-boz averta">ən böyük arzundur?</span></h1>
+          
+          
+          <div id="arzular" class="grid grid-cols-4 grid-rows-2 mt-8 gap-6">
+              <div class="card bg-[#FBE7DD] max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <span class="bg-white text-[14px] px-4 py-1 averta rounded-2xl"><b>12</b> ay, həftədə <b>3</b> gün</span>
+    <div class="justify-end card-actions flex flex-col">
+      <img src="src/img/imgi_7_1750936075_kurslar-ikon.png" class="w-30" alt="">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Fullstack Proqramlaşdırma</h1>
+      <p>
+        HTML, CSS, Tailwind, JS, React, NextJS, NodeJS, MongoDB, XML, API, Git, Deployment
+      </p>
+
+  </div>
+</div>
+             <div class="card bg-[#FBE7DD] max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <span class="bg-white text-[14px] px-4 py-1 averta rounded-2xl"><b>12</b> ay, həftədə <b>3</b> gün</span>
+    <div class="justify-end card-actions flex flex-col">
+      <img src="src/img/imgi_7_1750936075_kurslar-ikon.png" class="w-30" alt="">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Fullstack Proqramlaşdırma</h1>
+      <p>
+        HTML, CSS, Tailwind, JS, React, NextJS, NodeJS, MongoDB, XML, API, Git, Deployment
+      </p>
+
+  </div>
+</div><div class="card bg-[#FBE7DD] max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <span class="bg-white text-[14px] px-4 py-1 averta rounded-2xl"><b>12</b> ay, həftədə <b>3</b> gün</span>
+    <div class="justify-end card-actions flex flex-col">
+      <img src="src/img/imgi_7_1750936075_kurslar-ikon.png" class="w-30" alt="">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Fullstack Proqramlaşdırma</h1>
+      <p>
+        HTML, CSS, Tailwind, JS, React, NextJS, NodeJS, MongoDB, XML, API, Git, Deployment
+      </p>
+
+  </div>
+</div>
+           <div class="card bg-[#FBE7DD] max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <span class="bg-white text-[14px] px-4 py-1 averta rounded-2xl"><b>12</b> ay, həftədə <b>3</b> gün</span>
+    <div class="justify-end card-actions flex flex-col">
+      <img src="src/img/imgi_7_1750936075_kurslar-ikon.png" class="w-30" alt="">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Fullstack Proqramlaşdırma</h1>
+      <p>
+        HTML, CSS, Tailwind, JS, React, NextJS, NodeJS, MongoDB, XML, API, Git, Deployment
+      </p>
+
+  </div>
+</div>
+ <div class="card bg-[#FBE7DD] max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <span class="bg-white text-[14px] px-4 py-1 averta rounded-2xl"><b>12</b> ay, həftədə <b>3</b> gün</span>
+    <div class="justify-end card-actions flex flex-col">
+      <img src="src/img/imgi_7_1750936075_kurslar-ikon.png" class="w-30" alt="">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Fullstack Proqramlaşdırma</h1>
+      <p>
+        HTML, CSS, Tailwind, JS, React, NextJS, NodeJS, MongoDB, XML, API, Git, Deployment
+      </p>
+
+  </div>
+</div>
+
+ <div class="card bg-[#FBE7DD] max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <span class="bg-white text-[14px] px-4 py-1 averta rounded-2xl"><b>12</b> ay, həftədə <b>3</b> gün</span>
+    <div class="justify-end card-actions flex flex-col">
+      <img src="src/img/imgi_7_1750936075_kurslar-ikon.png" class="w-30" alt="">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Fullstack Proqramlaşdırma</h1>
+      <p>
+        HTML, CSS, Tailwind, JS, React, NextJS, NodeJS, MongoDB, XML, API, Git, Deployment
+      </p>
+
+  </div>
+</div>
+
+  <div class="card bg-[#FBE7DD] max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <span class="bg-white text-[14px] px-4 py-1 averta rounded-2xl"><b>12</b> ay, həftədə <b>3</b> gün</span>
+    <div class="justify-end card-actions flex flex-col">
+      <img src="src/img/imgi_7_1750936075_kurslar-ikon.png" class="w-30" alt="">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Fullstack Proqramlaşdırma</h1>
+      <p>
+        HTML, CSS, Tailwind, JS, React, NextJS, NodeJS, MongoDB, XML, API, Git, Deployment
+      </p>
+
+  </div>
+</div>
+
+          </div>
+        </div>
+
+      </section>
+      <section id="muellimler">
+          <div class="container">
+          <h1 class="font-title my-10 text-2xl md:text-3xl lg:text-[70px] color-qara averta font-bold">Hansı müəllimlər sənə <br/> <span class="color-aciq-boz averta">arzuladığın təhsili verəcək?</span></h1>
+
+          </div>
+           <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide flex flex-col">
+      <img src="src/img/imgi_19_VahidQasim.png" style="height: 300px; width: 300px; object-position: 100% 0%;filter: grayscale(100) brightness(1.1);" class="object-cover rounded-2xl" alt="">
+
+          <div class="card max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <div class="justify-end card-actions flex flex-col">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Vahid Qasım, MBA</h1>
+      <p class="color-aciq-boz text-[14px] averta">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+
+  </div>
+</div>
+          </div>
+           <div class="swiper-slide flex flex-col">
+      <img src="src/img/imgi_19_VahidQasim.png" style="height: 300px; width: 300px; object-position: 100% 0%;filter: grayscale(100) brightness(1.1);" class="object-cover rounded-2xl" alt="">
+
+          <div class="card max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <div class="justify-end card-actions flex flex-col">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Vahid Qasım, MBA</h1>
+      <p class="color-aciq-boz text-[14px] averta">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+
+  </div>
+</div>
+          </div> <div class="swiper-slide flex flex-col">
+      <img src="src/img/imgi_19_VahidQasim.png" style="height: 300px; width: 300px; object-position: 100% 0%;filter: grayscale(100) brightness(1.1);" class="object-cover rounded-2xl" alt="">
+
+          <div class="card max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <div class="justify-end card-actions flex flex-col">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Vahid Qasım, MBA</h1>
+      <p class="color-aciq-boz text-[14px] averta">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+
+  </div>
+</div>
+          </div> <div class="swiper-slide flex flex-col">
+      <img src="src/img/imgi_19_VahidQasim.png" style="height: 300px; width: 300px; object-position: 100% 0%;filter: grayscale(100) brightness(1.1);" class="object-cover rounded-2xl" alt="">
+
+          <div class="card max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <div class="justify-end card-actions flex flex-col">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Vahid Qasım, MBA</h1>
+      <p class="color-aciq-boz text-[14px] averta">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+
+  </div>
+</div>
+          </div> <div class="swiper-slide flex flex-col">
+      <img src="src/img/imgi_19_VahidQasim.png" style="height: 300px; width: 300px; object-position: 100% 0%;filter: grayscale(100) brightness(1.1);" class="object-cover rounded-2xl" alt="">
+
+          <div class="card max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <div class="justify-end card-actions flex flex-col">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Vahid Qasım, MBA</h1>
+      <p class="color-aciq-boz text-[14px] averta">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+
+  </div>
+</div>
+          </div> <div class="swiper-slide flex flex-col">
+      <img src="src/img/imgi_19_VahidQasim.png" style="height: 300px; width: 300px; object-position: 100% 0%;filter: grayscale(100) brightness(1.1);" class="object-cover rounded-2xl" alt="">
+
+          <div class="card max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <div class="justify-end card-actions flex flex-col">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Vahid Qasım, MBA</h1>
+      <p class="color-aciq-boz text-[14px] averta">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+
+  </div>
+</div>
+          </div> <div class="swiper-slide flex flex-col">
+      <img src="src/img/imgi_19_VahidQasim.png" style="height: 300px; width: 300px; object-position: 100% 0%;filter: grayscale(100) brightness(1.1);" class="object-cover rounded-2xl" alt="">
+
+          <div class="card max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <div class="justify-end card-actions flex flex-col">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Vahid Qasım, MBA</h1>
+      <p class="color-aciq-boz text-[14px] averta">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+
+  </div>
+</div>
+          </div> <div class="swiper-slide flex flex-col">
+      <img src="src/img/imgi_19_VahidQasim.png" style="height: 300px; width: 300px; object-position: 100% 0%;filter: grayscale(100) brightness(1.1);" class="object-cover rounded-2xl" alt="">
+
+          <div class="card max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <div class="justify-end card-actions flex flex-col">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Vahid Qasım, MBA</h1>
+      <p class="color-aciq-boz text-[14px] averta">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+
+  </div>
+</div>
+          </div> <div class="swiper-slide flex flex-col">
+      <img src="src/img/imgi_19_VahidQasim.png" style="height: 300px; width: 300px; object-position: 100% 0%;filter: grayscale(100) brightness(1.1);" class="object-cover rounded-2xl" alt="">
+
+          <div class="card max-w-full card-lg rounded-[30px] ">
+  <div class="card-body flex-col card-sm flex items-center justify-center text-center">
+    <div class="justify-end card-actions flex flex-col">
+    </div>
+      <h1 class="font-bold text-2xl color-qara averta">Vahid Qasım, MBA</h1>
+      <p class="color-aciq-boz text-[14px] averta">İT üzrə 18 il təcrübəyə malik, 500-dən çox veb layihənin müəllifi, Sahil IT şirkətinin qurucusudur</p>
+
+  </div>
+</div>
+          </div>
+        </div>
+      </div>
+
+ 
+      </section>
+      <img src="src/img/01.jpeg" class="w-screen h-[500px] object-cover" alt="">
+<section>
+  <div class="container">
+      <h1 class="font-title my-10 text-2xl md:text-3xl lg:text-[70px] color-qara averta font-bold">Tələbələr bizim haqqımızda <br/> <span class="color-aciq-boz averta">nə düşünür?</span></h1>
+      <div class="flex flex-row flex-wrap gap-4 items-center justify-center">
+        <div class="video overflow-hidden rounded-[20px]">
+          <iframe title="vimeo-player" class="rounded-[20px]" src="https://player.vimeo.com/video/1077569680?h=0e94e252e1" width="300" height="300" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+        </div>
+        <div class="video rounded-[20px]">
+          <iframe title="vimeo-player" class="rounded-[20px]"  src="https://player.vimeo.com/video/1077609691?h=fdcf143a69" width="300" height="300" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+        </div>
+        <div class="video rounded-[20px]">
+          <iframe title="vimeo-player" class="rounded-[20px]"  src="https://player.vimeo.com/video/1077609759?h=f8bb533646" width="300" height="300" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+        </div>
+        <div class="video rounded-[20px]">
+          <iframe title="vimeo-player" class="rounded-[20px]"  src="https://player.vimeo.com/video/1077609817?h=2cd64bf757" width="300" height="300" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+        </div>
+      </div>
+  </div>
+</section>
+
+<section class="bg-[#F5F5F5]">
+  <div class="container">
+      <h1 class="font-title my-10 text-2xl md:text-3xl lg:text-[70px] color-qara averta font-bold">Minlərlə uğurlu tələbənin <br/> <span class="color-aciq-boz averta">bizi seçmə səbəbləri nə idi?</span></h1>
+
+       
+  </div>
+   <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/imgi_39_div6.png" style="height: 140px; width: 140px;" alt="">
+            <span class="averta text-[16px] font-bold">24/7 açıq mərkəz</span>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/div8.png" style="height: 140px; width: 140px;" alt="">
+            <span class="averta text-[16px] font-bold">Finland təhsil metodu</span>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/imgi_39_div6.png" style="height: 140px; width: 140px;" alt="">
+            <span class="averta text-[16px] font-bold">Karyera mərkəzi</span>
+        </div>
+      </div>
+     <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/imgi_39_div6.png" style="height: 140px; width: 140px;" alt="">
+            <span class="averta text-[16px] font-bold">Hər dərs praktiki məşğələ</span>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/imgi_39_div6.png" style="height: 140px; width: 140px;" alt="">
+            <span class="averta text-[16px] font-bold">Mentor dəstəyi</span>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/imgi_39_div6.png" style="height: 140px; width: 140px;" alt="">
+            <span class="averta text-[16px] font-bold">Internshiplərə qəbul</span>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/imgi_39_div6.png" style="height: 140px; width: 140px;" alt="">
+            <span class="averta text-[16px] font-bold">24/7 açıq mərkəz</span>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/imgi_39_div6.png" style="height: 140px; width: 140px;" alt="">
+            <span class="averta text-[16px] font-bold">Bootcamp sistemi</span>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/imgi_39_div6.png" style="height: 140px; width: 140px;" alt="">
+            <span class="averta text-[16px] font-bold">Dərəcəli diplom</span>
+        </div>
+      </div>
+
+      
+    </div>
+  </div>
+<div class="container">
+      <h1 class="font-title my-10 text-2xl md:text-3xl lg:text-[70px] color-qara averta font-bold">Məzunlar <br/> <span class="color-aciq-boz averta">hara getdi?</span></h1>
+
+  </div>
+  <div id="isdiyenler" class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/sukur_ibadov.jpeg" class="rounded-2xl" style="height: 140px; width: 140px;" alt="">
+            <span class="averta my-4 text-[16px] font-bold">Şükür İbadov</span>
+            <img src="src/img/imgi_61_kapitalbank.png" class="rounded-xl p-2 " alt="" style="outline: 2px solid #a1a1a1; width: 150px;">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/sukur_ibadov.jpeg" class="rounded-2xl" style="height: 140px; width: 140px;" alt="">
+            <span class="averta my-4 text-[16px] font-bold">Şükür İbadov</span>
+            <img src="src/img/imgi_61_kapitalbank.png" class="rounded-xl p-2 " alt="" style="outline: 2px solid #a1a1a1; width: 150px;">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/sukur_ibadov.jpeg" class="rounded-2xl" style="height: 140px; width: 140px;" alt="">
+            <span class="averta my-4 text-[16px] font-bold">Şükür İbadov</span>
+            <img src="src/img/imgi_61_kapitalbank.png" class="rounded-xl p-2 " alt="" style="outline: 2px solid #a1a1a1; width: 150px;">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/sukur_ibadov.jpeg" class="rounded-2xl" style="height: 140px; width: 140px;" alt="">
+            <span class="averta my-4 text-[16px] font-bold">Şükür İbadov</span>
+            <img src="src/img/imgi_61_kapitalbank.png" class="rounded-xl p-2 " alt="" style="outline: 2px solid #a1a1a1; width: 150px;">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/sukur_ibadov.jpeg" class="rounded-2xl" style="height: 140px; width: 140px;" alt="">
+            <span class="averta my-4 text-[16px] font-bold">Şükür İbadov</span>
+            <img src="src/img/imgi_61_kapitalbank.png" class="rounded-xl p-2 " alt="" style="outline: 2px solid #a1a1a1; width: 150px;">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/sukur_ibadov.jpeg" class="rounded-2xl" style="height: 140px; width: 140px;" alt="">
+            <span class="averta my-4 text-[16px] font-bold">Şükür İbadov</span>
+            <img src="src/img/imgi_61_kapitalbank.png" class="rounded-xl p-2 " alt="" style="outline: 2px solid #a1a1a1; width: 150px;">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/sukur_ibadov.jpeg" class="rounded-2xl" style="height: 140px; width: 140px;" alt="">
+            <span class="averta my-4 text-[16px] font-bold">Şükür İbadov</span>
+            <img src="src/img/imgi_61_kapitalbank.png" class="rounded-xl p-2 " alt="" style="outline: 2px solid #a1a1a1; width: 150px;">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/sukur_ibadov.jpeg" class="rounded-2xl" style="height: 140px; width: 140px;" alt="">
+            <span class="averta my-4 text-[16px] font-bold">Şükür İbadov</span>
+            <img src="src/img/imgi_61_kapitalbank.png" class="rounded-xl p-2 " alt="" style="outline: 2px solid #a1a1a1; width: 150px;">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img src="src/img/sukur_ibadov.jpeg" class="rounded-2xl" style="height: 140px; width: 140px;" alt="">
+            <span class="averta my-4 text-[16px] font-bold">Şükür İbadov</span>
+            <img src="src/img/imgi_61_kapitalbank.png" class="rounded-xl p-2 " alt="" style="outline: 2px solid #a1a1a1; width: 150px;">
+        </div>
+      </div>
+
+     
+
+      
+    </div>
+  </div>
+</section>  
+
+<section>
+  <div class="container">
+      <h1 class="font-title my-10 text-2xl md:text-3xl lg:text-[70px] color-qara averta font-bold">Partnyor <br/> <span class="color-aciq-boz averta">və tərəfdaşlarımız.</span></h1>
+
+      <div class="flex gap-10 justify-center items-center flex-row flex-wrap">
+        <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+        <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+        <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+        <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+        <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+        <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+        <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+        <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+        <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+        <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+         <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+         <div class="card rounded-xl flex items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_70_ada.png" style="height: 80px; width: auto;" alt="">
+        </div>
+      </div>
+  </div>
+</section>
+<section>
+  <div class="container">
+      <h1 class="font-title my-10 text-2xl md:text-3xl lg:text-[70px] color-qara averta font-bold">Dərəcəli diplom<br/> <span class="color-aciq-boz averta">və sertifikat.</span></h1>
+      <div class="card rounded-xl flex flex-row items-center justify-center p-5 bg-[#F5F6FA]">
+          <img src="src/img/imgi_82_diplom2.png" style="height: 300px; width: auto;" alt="">
+          <div>
+            <h1 class="font-title my-10 text-2xl md:text-3xl lg:text-[30px] color-qara my-5 averta font-bold">Çəkdiyin əziyyət hədər olmasın</span></h1>
+            <p class="color-boz my-5">Təhsilə həvəsi olan ilə daha çox həvəsi olanı fərqləndirmək üçün ədalətli dərəcələndirmə metodu tətbiq etmişik. Davamiyyət, aylıq testlərdən aldığın nəticələr və final layihədə qazandığın bal ilə yekun bal ortaya çıxır və nəticənə uyğun dərəcə ilə diploma sahib olursan.</p>
+            <div class="" style="    background: #484848;
+    color: white;
+    border-radius: 12px;
+    padding: 16px 51px;
+    transition: 0.2s;
+    font-weight: 500;
+    display: block;
+    width: fit-content;">Pulsuz sınaq dərsinə yazıl</div>
+          </div>
+        </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+<h1 class="font-title my-10 text-2xl md:text-3xl lg:text-[70px] color-qara averta font-bold">Tədrisin sonuna qədər öyrənə bilməsən<br/> <span class="color-aciq-boz averta">tamamilə ödənişsiz şərtlərlə yenidən təhsil al.</span></h1>
+      <h1 class="aciqlama text-2xl averta ">
+        Hər kəsin öyrənmə sürəti eyni deyil. Biz bunu başa düşür və öyrənənədək sənin yanındayıq!
+
+Finland təhsil modelinin əsas sütunlarından birini individual qavrama məntiqi və müvafiq həllyönümlü yanaşma təşkil edir. Akademiyada finland metodunun digər prinsipləri kimi, məhz bu xüsusiyyət də tətbiq edilir.
+      </h1>
+  </div>
+      
+</section>
+<section>
+  <div class="container">
+<h1 class="font-title my-10 text-2xl md:text-3xl lg:text-[70px] color-qara averta font-bold">Hansı məkanda<br/> <span class="color-aciq-boz averta">təhsil alacaqsan?</span></h1>
+    
+  </div>
+  <div id="otaqlar" class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img class=" rounded-2xl" src="src/img/narinci_otaq.jpeg" style="width: 700px; height: auto;" alt="">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img class=" rounded-2xl" src="src/img/narinci_otaq.jpeg" style="width: 700px; height: auto;" alt="">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img class=" rounded-2xl" src="src/img/narinci_otaq.jpeg" style="width: 700px; height: auto;" alt="">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img class=" rounded-2xl" src="src/img/narinci_otaq.jpeg" style="width: 700px; height: auto;" alt="">
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="card rounded-2xl p-10 bg-white flex flex-col justify-center content-center outline-1">
+            <img class=" rounded-2xl" src="src/img/narinci_otaq.jpeg" style="width: 700px; height: auto;" alt="">
+        </div>
+      </div>
+
+      
+    </div>
+  </div>
+</section>
+</main>
+  
+  <footer style="color: white!important;" class="footer text-white sm:footer-horizontal bg-[#3A3A3A] text-base-content p-10">
+  <aside>
+    <img src="src/img/imgi_109_teqaud-proqrami.png" alt="">
+    <p>
+      ACME Industries Ltd.
+      <br />
+      Providing reliable tech since 1992
+    </p>
+  </aside>
+  <nav>
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 4,
+      centeredSlides: true,
+      spaceBetween: 30,
+      loop:true,
+      grabCursor: true,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+        
